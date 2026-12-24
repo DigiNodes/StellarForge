@@ -26,6 +26,8 @@ Open a focused pull request here for:
 
 Implementation bugs, feature tasks, tests, and contributor assignments belong in the owning component repository.
 
+For shared expectations covering pull request quality, CI/CD, workflow security, review, and release controls, see the [StellarForge CI/CD and Contributor Standards](./docs/policies/ci-cd-contributor-standards.md). Component repositories retain their own implementation-specific contributor instructions.
+
 ## Governance change workflow
 
 1. Create a short-lived branch from `main`.
