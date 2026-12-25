@@ -133,6 +133,8 @@ Each implementation repository owns its release pipeline and secrets. Shared exp
 - auditable versioning and release notes;
 - private vulnerability reporting.
 
+The [StellarForge CI/CD and Contributor Standards](./docs/policies/ci-cd-contributor-standards.md) defines the shared expectations for contributor changes, automated validation, workflow security, review, and release controls. Component repositories implement these expectations through their own toolchains and documented procedures.
+
 Project governance must never require contributors to expose wallet keys, signing secrets, tokens, or production credentials.
 
 ## Amendments
