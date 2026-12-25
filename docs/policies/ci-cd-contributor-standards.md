@@ -1,6 +1,6 @@
 # StellarForge CI/CD and Contributor Standards
 
-**Status:** Proposed  
+**Status:** Approved  
 **Policy owner:** Project Maintainers  
 **Implementation owners:** Component Maintainers  
 **Applies to:** Official StellarForge repositories and project-controlled modules
